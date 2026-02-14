@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Rav ❤️</title>
+
+<style>
+
+body {
+    margin:0;
+    font-family:'Segoe UI', cursive;
+    background: linear-gradient(120deg, #ff9a9e, #fad0c4);
+    overflow:auto;
+    color:white;
+    text-align:center;
+}
+
+/* floating hearts */
+.heart {
+    position:fixed;
+    bottom:-20px;
+    font-size:20px;
+    animation: floatUp 6s linear infinite;
+    opacity:0.7;
+}
+
+@keyframes floatUp {
+    from {
+        transform: translateY(0);
+        opacity:0.7;
+    }
+    to {
+        transform: translateY(-100vh);
+        opacity:0;
+    }
+}
+
+/* container */
+.container {
+    max-width:800px;
+    margin:auto;
+    padding:30px;
+    background: rgba(255,255,255,0.15);
+    border-radius:20px;
+    margin-top:40px;
+}
+
+/* button */
+button {
+    padding:15px 30px;
+    border:none;
+    border-radius:30px;
+    font-size:18px;
+    cursor:pointer;
+    margin:10px;
+    background:white;
+    color:#ff4d6d;
+}
+
+/* hidden elements */
+.hidden {
+    display:none;
+}
+
+/* photos */
+.photos img {
+    width:250px;
+    border-radius:15px;
+    margin:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- MUSIC -->
+<audio autoplay loop>
+<source src="your-music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- FLOATING HEARTS -->
+<script>
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "💗";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = Math.random()*20 + 15 + "px";
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 6000);
+}
+setInterval(createHeart, 300);
+</script>
+
+<div class="container">
+
+<h1>Dear Rav ❤️</h1>
+
+<p>
+You are the most beautiful person, inside and out. Even though we have our hard times and kaafi nok-jhok, my love for you never fades. I know I have brought with me a lot of troubles but I promise you a few things:
+</p>
+
+<p>
+• I will never make you feel bad about yourself<br>
+• I will always love you (good & bad days both)<br>
+• I will always prioritise you<br>
+• I will never let you down<br>
+• I will never break your trust<br>
+• I will always choose YOU ❤️
+</p>
+
+<p>
+I don't know how good or better this message and effort would make you feel, but it is just another of many many efforts that I am willing to make for you. I want to give you the world because you deserve it.
+</p>
+
+<p>
+I know kafi tough to handle hojata hu, kabhi kisi ne itna sar par nhi chadhaya na toh nakhre aajate hai naturally, tum jaisa dramebaaz hi meri jaisi dramaqueen (jo tumne bnayi hai) ko sambhal sakta hai.
+</p>
+
+<p>
+Thank you for choosing me mote ❤️
+</p>
+
+<p>
+My life is yours, I am yours. FOR-EVER! ❤️
+</p>
+
+<button onclick="showSurprise()">Click for surprise 🎁</button>
+
+<div id="surprise" class="hidden">
+
+<h2>You are stuck with me forever now 😊❤️</h2>
+
+<div class="photos">
+<img src="photo1.JPG">
+<img src="photo2.JPG">
+<img src="photo3.JPG">
+</div>
+
+<h2>Smile with your teeth if you love me 😌</h2>
+
+<button onclick="yesClicked()">YES 😍</button>
+<button onclick="noClicked()">NO 😒</button>
+
+<p id="response"></p>
+
+</div>
+
+</div>
+
+<script>
+
+function showSurprise() {
+document.getElementById("surprise").classList.remove("hidden");
+}
+
+function yesClicked() {
+document.getElementById("response").innerHTML =
+" I knew it 😌❤️ I love you endlessly Rav.";
+}
+
+function noClicked() {
+document.getElementById("response").innerHTML =
+"Too late. You're mine forever anyway 😌❤️";
+}
+
+</script>
+
+</body>
+</html>
